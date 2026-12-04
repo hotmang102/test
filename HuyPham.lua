@@ -434,37 +434,37 @@ end
 getgenv().Nousigi = true
 
 local tbl = {
-    ["Border Color"] = Color3.fromRGB(255, 85, 85),
+    ["Border Color"] = Color3.fromRGB(90, 90, 90),
     ["Click Effect Color"] = Color3.fromRGB(240, 240, 240),
-    ["Setting Icon Color"] = Color3.fromRGB(255, 110, 110),
-    ["Logo Image"] = "rbxassetid://5009915795",
+    ["Setting Icon Color"] = Color3.fromRGB(190, 190, 190),
+    ["Logo Image"] = "rbxassetid://137819927531878",
     ["Search Icon Color"] = Color3.fromRGB(255, 255, 255),
-    ["Search Icon Highlight Color"] = Color3.fromRGB(255, 85, 85),
+    ["Search Icon Highlight Color"] = Color3.fromRGB(200, 200, 200),
     ["GUI Text Color"] = Color3.fromRGB(235, 235, 235),
     ["Text Color"] = Color3.fromRGB(235, 235, 235),
     ["Placeholder Text Color"] = Color3.fromRGB(178, 178, 178),
-    ["Title Text Color"] = Color3.fromRGB(255, 85, 85),
-    ["Background Main Color"] = Color3.fromRGB(30, 30, 30),
-    ["Background 1 Color"] = Color3.fromRGB(40, 40, 40),
+    ["Title Text Color"] = Color3.fromRGB(235, 235, 235),
+    ["Background Main Color"] = Color3.fromRGB(12, 12, 12),
+    ["Background 1 Color"] = Color3.fromRGB(22, 22, 22),
     ["Background 1 Transparency"] = 1,
-    ["Background 2 Color"] = Color3.fromRGB(50, 50, 50),
-    ["Background 3 Color"] = Color3.fromRGB(60, 60, 60),
+    ["Background 2 Color"] = Color3.fromRGB(32, 32, 32),
+    ["Background 3 Color"] = Color3.fromRGB(44, 44, 44),
     ["Background Image"] = "",
-    ["Page Selected Color"] = Color3.fromRGB(255, 85, 85),
-    ["Section Text Color"] = Color3.fromRGB(255, 85, 85),
-    ["Section Underline Color"] = Color3.fromRGB(255, 85, 85),
-    ["Toggle Border Color"] = Color3.fromRGB(255, 85, 85),
+    ["Page Selected Color"] = Color3.fromRGB(150, 150, 150),
+    ["Section Text Color"] = Color3.fromRGB(200, 200, 200),
+    ["Section Underline Color"] = Color3.fromRGB(120, 120, 120),
+    ["Toggle Border Color"] = Color3.fromRGB(140, 140, 140),
     ["Toggle Checked Color"] = Color3.fromRGB(235, 235, 235),
     ["Toggle Desc Color"] = Color3.fromRGB(185, 185, 185),
-    ["Button Color"] = Color3.fromRGB(255, 85, 85),
-    ["Label Color"] = Color3.fromRGB(255, 100, 100),
+    ["Button Color"] = Color3.fromRGB(90, 90, 90),
+    ["Label Color"] = Color3.fromRGB(220, 220, 220),
     ["Dropdown Icon Color"] = Color3.fromRGB(235, 235, 235),
-    ["Dropdown Selected Color"] = Color3.fromRGB(255, 85, 85),
-    ["Dropdown Selected Check Color"] = Color3.fromRGB(230, 100, 100),
-    ["Textbox Highlight Color"] = Color3.fromRGB(255, 85, 85),
-    ["Box Highlight Color"] = Color3.fromRGB(255, 85, 85),
+    ["Dropdown Selected Color"] = Color3.fromRGB(110, 110, 110),
+    ["Dropdown Selected Check Color"] = Color3.fromRGB(220, 220, 220),
+    ["Textbox Highlight Color"] = Color3.fromRGB(150, 150, 150),
+    ["Box Highlight Color"] = Color3.fromRGB(150, 150, 150),
     ["Slider Line Color"] = Color3.fromRGB(70, 70, 70),
-    ["Slider Highlight Color"] = Color3.fromRGB(255, 64, 64),
+    ["Slider Highlight Color"] = Color3.fromRGB(170, 170, 170),
     ["Tween Animation 1 Speed"] = 0,
     ["Tween Animation 2 Speed"] = 0,
     ["Tween Animation 3 Speed"] = 0,
@@ -472,36 +472,36 @@ local tbl = {
 }
 
 local tbl2 = {
-    ["Page Selected Color"] = Color3.fromRGB(255, 214, 94),
-    ["Section Underline Color"] = Color3.fromRGB(255, 200, 72),
-    ["Toggle Border Color"] = Color3.fromRGB(255, 214, 94),
-    ["Toggle Checked Color"] = Color3.fromRGB(250, 190, 50),
-    ["Button Color"] = Color3.fromRGB(255, 214, 94),
-    ["Dropdown Selected Color"] = Color3.fromRGB(255, 214, 94),
-    ["Dropdown Selected Check Color"] = Color3.fromRGB(250, 190, 50),
-    ["Textbox Highlight Color"] = Color3.fromRGB(255, 214, 94),
-    ["Box Highlight Color"] = Color3.fromRGB(255, 214, 94),
-    ["Slider Highlight Color"] = Color3.fromRGB(255, 214, 94),
-    ["Background Main Color"] = Color3.fromRGB(18, 18, 22),
-    ["Background 1 Color"] = Color3.fromRGB(28, 28, 34),
+    ["Page Selected Color"] = Color3.fromRGB(150, 150, 150),
+    ["Section Underline Color"] = Color3.fromRGB(120, 120, 120),
+    ["Toggle Border Color"] = Color3.fromRGB(140, 140, 140),
+    ["Toggle Checked Color"] = Color3.fromRGB(235, 235, 235),
+    ["Button Color"] = Color3.fromRGB(90, 90, 90),
+    ["Dropdown Selected Color"] = Color3.fromRGB(110, 110, 110),
+    ["Dropdown Selected Check Color"] = Color3.fromRGB(220, 220, 220),
+    ["Textbox Highlight Color"] = Color3.fromRGB(150, 150, 150),
+    ["Box Highlight Color"] = Color3.fromRGB(150, 150, 150),
+    ["Slider Highlight Color"] = Color3.fromRGB(170, 170, 170),
+    ["Background Main Color"] = Color3.fromRGB(12, 12, 12),
+    ["Background 1 Color"] = Color3.fromRGB(22, 22, 22),
     ["Background 1 Transparency"] = 0.25,
-    ["Background 2 Color"] = Color3.fromRGB(38, 38, 46),
-    ["Background 3 Color"] = Color3.fromRGB(48, 48, 56),
+    ["Background 2 Color"] = Color3.fromRGB(32, 32, 32),
+    ["Background 3 Color"] = Color3.fromRGB(44, 44, 44),
     ["Background Image"] = "",
     ["GUI Text Color"] = Color3.fromRGB(235, 235, 230),
     ["Text Color"] = Color3.fromRGB(235, 235, 230),
-    ["Title Text Color"] = Color3.fromRGB(255, 214, 94),
-    ["Section Text Color"] = Color3.fromRGB(220, 220, 210),
+    ["Title Text Color"] = Color3.fromRGB(235, 235, 235),
+    ["Section Text Color"] = Color3.fromRGB(200, 200, 200),
     ["Placeholder Text Color"] = Color3.fromRGB(170, 170, 160),
     ["Toggle Desc Color"] = Color3.fromRGB(190, 190, 180),
-    ["Label Color"] = Color3.fromRGB(240, 240, 230),
-    ["Border Color"] = Color3.fromRGB(90, 90, 70),
+    ["Label Color"] = Color3.fromRGB(220, 220, 220),
+    ["Border Color"] = Color3.fromRGB(90, 90, 90),
     ["Text Stroke Transparency"] = 0.85,
-    ["Setting Icon Color"] = Color3.fromRGB(220, 220, 210),
+    ["Setting Icon Color"] = Color3.fromRGB(190, 190, 190),
     ["Dropdown Icon Color"] = Color3.fromRGB(220, 220, 210),
     ["Search Icon Color"] = Color3.fromRGB(240, 240, 230),
-    ["Search Icon Highlight Color"] = Color3.fromRGB(255, 214, 94),
-    ["Logo Image"] = "rbxassetid://5009915795",
+    ["Search Icon Highlight Color"] = Color3.fromRGB(200, 200, 200),
+    ["Logo Image"] = "rbxassetid://137819927531878",
     ["Click Effect Color"] = Color3.fromRGB(230, 230, 220),
     ["Slider Line Color"] = Color3.fromRGB(80, 80, 60),
     ["Tween Animation 1 Speed"] = 0,
@@ -921,7 +921,7 @@ local function fn3(arg)
     uiCorner3.CornerRadius = UDim.new(1, 0)
     uiCorner3.Name = "RuafimgCorner"
     uiCorner3.Parent = imageLabel2
-    textLabel.Text = "<font color=\"rgb(" .. (tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[1]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[2]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[3])) .. ")\">Banana Cat Hub</font> " .. getgenv().TitleNameNoti
+    textLabel.Text = "<font color=\"rgb(" .. (tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[1]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[2]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[3])) .. ")\">Huy Pham</font> " .. getgenv().TitleNameNoti
     textLabel.Name = "TextLabelNoti"
     textLabel.Parent = frame5
     textLabel.BackgroundColor3 = Color3.fromRGB(230, 230, 230)
@@ -1021,11 +1021,11 @@ tbl3.CreateNoti = function(arg, arg2)
             pcall(function()
                 local StarterGui = game:GetService("StarterGui")
                 local setCore = StarterGui.SetCore
-                local tbl5 = {Title = "Banana Cat Hub"}
+                local tbl5 = {Title = "Huy Pham"}
                 local desc = arg.Desc
                 local text = desc or ""
                 tbl5.Text = text
-                tbl5.Icon = "rbxassetid://16791647668"
+                tbl5.Icon = "rbxassetid://137819927531878"
                 local showTime = arg.ShowTime
                 local duration = showTime or 10
                 tbl5.Duration = duration
@@ -1037,7 +1037,7 @@ end
 
 tbl3.CreateMain = function(arg)
     local str = tostring(arg.Title)
-    local text = str or "Banana Cat Hub"
+    local text = str or "Huy Pham"
     local genv2 = getgenv()
     local desc = arg.Desc
     local mainDesc = desc or ""
@@ -1081,7 +1081,7 @@ tbl3.CreateMain = function(arg)
     imageLabel2.ImageColor3 = getgenv().UIColor["Border Color"]
     imageLabel2.ImageTransparency = 1
     imageLabel2.ImageColor3 = getgenv().UIColor["Title Text Color"]
-    textLabel.Text = "<font color=\"rgb(" .. (tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[1]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[2]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[3])) .. ")\">Banana Cat Hub</font> " .. getgenv().MainDesc
+    textLabel.Text = "<font color=\"rgb(" .. (tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[1]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[2]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[3])) .. ")\">Huy Pham</font> " .. getgenv().MainDesc
     local imageLabel4 = Instance.new("ImageLabel")
     imageLabel4.Name = "MainContainer"
     imageLabel4.Parent = frame3
@@ -1186,7 +1186,7 @@ tbl3.CreateMain = function(arg)
     textLabel.TextWrapped = true
     textLabel.TextXAlignment = Enum.TextXAlignment.Left
     textLabel.TextColor3 = getgenv().UIColor["GUI Text Color"]
-    textLabel.Text = "<font color=\"rgb(" .. (tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[1]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[2]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[3])) .. ")\">Banana Cat Hub</font> " .. getgenv().MainDesc
+    textLabel.Text = "<font color=\"rgb(" .. (tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[1]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[2]) .. "," .. tostring(tbl4.Getcolor(getgenv().UIColor["Title Text Color"])[3])) .. ")\">Huy Pham</font> " .. getgenv().MainDesc
     frame5.Name = "Background1"
     frame5.Parent = frame8
     frame5.Position = UDim2.new(0, 5, 0, 0)
