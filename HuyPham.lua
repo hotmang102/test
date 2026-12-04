@@ -1,6 +1,6 @@
 -- Huy Pham - Blox Fruits (Obscura-ready build, external key gate removed)
 -- Halloween core loader from the supplied v2_clean.lua.txt source.
-do
+task.spawn(function()
     local loaded = Core and Core.Halloween
     if not loaded then
         for attempt = 1, 2 do
@@ -15,12 +15,29 @@ do
             task.wait(1)
         end
     end
-end
+end)
 if getgenv().__BF_LOADED then
 	return getgenv().__BF_RESULT
 end
 if not getgenv().__BF_LOADED then
 	getgenv().LoadScript = nil
+end
+do
+	local bf = {
+		[2753915549] = true, [4442272183] = true, [7449423635] = true,
+		[100117331123089] = true, [79091703265657] = true, [85211729168715] = true,
+	}
+	if not bf[game.PlaceId] then
+		warn("[Huy Pham] Day khong phai Blox Fruits (PlaceId " .. tostring(game.PlaceId) .. "). Hay vao Blox Fruits roi chay lai.")
+		pcall(function()
+			game:GetService("StarterGui"):SetCore("SendNotification", {
+				Title = "Huy Pham",
+				Text = "Day khong phai Blox Fruits. Hay vao Blox Fruits roi chay lai.",
+				Duration = 8,
+			})
+		end)
+		return
+	end
 end
 
 repeat
@@ -386,8 +403,9 @@ getgenv().CheckPlaceId2 = game.PlaceId == 4442272183 and 4442272183 or 790917032
 getgenv().CheckPlaceId3 = game.PlaceId == 2753915549 and 2753915549 or 85211729168715
 getgenv().LoadScript = true
 local t = game.Players.LocalPlayer
-getgenv().getupvalue = debug.getupvalue
-getgenv().getupvalues = debug.getupvalues
+pcall(function() getgenv().getupvalue = getgenv().getupvalue or debug.getupvalue end)
+pcall(function() getgenv().getupvalues = getgenv().getupvalues or debug.getupvalues end)
+print("[Huy Pham] stage 1: vao game OK")
 wOrigin = game:GetService("Workspace"):WaitForChild("_WorldOrigin")
 CommF = game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("CommF_")
 vu = game:GetService("VirtualUser")
@@ -396,6 +414,7 @@ game:GetService("Players").LocalPlayer.Idled:connect(function()
 	wait(1)
 	vu:Button2Up(Vector2.new(0, 0), workspace.CurrentCamera.CFrame)
 end)
+print("[Huy Pham] stage 2: dang tao menu")
 local A = (function()
 -- Recovered Luau source by ZeroVector
 local function __store_list(t, start, ...)
@@ -3907,6 +3926,7 @@ tbl3.CreateNoti({
 return tbl3
 end)()
 getgenv().__HP_UI = A
+print("[Huy Pham] stage 3: menu da tao")
 Main = guardUI(A.CreateMain({ Title = "Huy Pham", Desc = " - Blox Fruit" }), "Main")
 PageShop = Main.CreatePage({ Page_Name = "Shop", Page_Title = "Shop" })
 getgenv().Options = A.Options
@@ -26216,4 +26236,5 @@ task.delay(3, function()
 		end
 	end)
 end)
+print("[Huy Pham] stage 4: script nap xong")
 getgenv().__BF_LOADED = true
